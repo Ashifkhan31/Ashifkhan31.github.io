@@ -35,3 +35,14 @@ a {
 .container img {
   padding: 10px;
 }
+
+.grid {
+  display: grid;
+  grid-template-columns: max-content max-content;
+}
+
+.grid div {
+  padding-right: 6px;
+  padding-top: 1px;
+  padding-bottom: 1px;
+}
