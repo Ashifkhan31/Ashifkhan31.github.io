@@ -6,6 +6,7 @@ body {
 
 a {
   color: #e6aaca;
+  text-wrap: nowrap;
 }
 
 .tab {
@@ -34,4 +35,17 @@ a {
 
 .container img {
   padding: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: max-content max-content;
+  padding-top: 12px;
+  padding-bottom: 14px;
+}
+
+.grid div {
+  padding-right: 6px;
+  padding-top: 1px;
+  padding-bottom: 1px;
 }
