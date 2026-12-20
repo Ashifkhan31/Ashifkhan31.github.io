@@ -31,6 +31,7 @@ a {
   justify-content: center;
   flex-wrap: wrap;
   padding-top: 5px;
+  padding-bottom: 5px;
 }
 
 .container img {
