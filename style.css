@@ -39,7 +39,7 @@ a {
 
 .grid {
   display: grid;
-  grid-template-columns: min-content auto;
+  grid-template-columns: min-content min-content auto;
   padding-top: 12px;
   padding-bottom: 14px;
 }
